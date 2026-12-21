@@ -37,7 +37,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <!-- Dependency versions -->
     <junit-framework.version>5.14.5</junit-framework.version>
-    <spring-framework.version>7.1.0</spring-framework.version>
+    <spring-framework.version>7.1.1</spring-framework.version>
   </properties>
 
   <dependencyManagement>
