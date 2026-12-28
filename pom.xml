@@ -246,6 +246,7 @@
               <excludes>
                 <exclude>*:*:*:jar:compile</exclude>
               </excludes>
+              <ignoreOptionals>true</ignoreOptionals>
             </bannedDependencies>
             <dependencyConvergence/>
           </rules>
